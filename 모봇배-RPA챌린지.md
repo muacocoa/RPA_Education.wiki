@@ -158,13 +158,13 @@ https://github.com/muacocoa/RPA_Education/assets/170056802/3fd874fc-6807-44d4-bb
 
 <br/>
 
-📂 [Stage 2 [흐름파악]액티비티 배치왕.zip](https://github.com/user-attachments/files/16061639/default.zip)
+📂 [Stage 2 [흐름파악]액티비티 배치왕.zip](https://github.com/user-attachments/files/16065573/1._._.zip)
 <br/>
-📂 [Stage 3 [문제해결] 틀린 코드 찾기.zip](https://github.com/user-attachments/files/16061644/default.zip)
+📂 [Stage 3 [문제해결] 틀린 코드 찾기.zip](https://github.com/user-attachments/files/16065577/2._._.zip)
 <br/>
-📂 [Stage 4 [팀워크] 이어만들기.zip](https://github.com/user-attachments/files/16061650/default.zip)
+📂 [Stage 4 [팀워크] 이어만들기.zip](https://github.com/user-attachments/files/16065581/3._.zip)
 <br/>
-📂 [Stage 5 [스피드런] 누구보다 빠르게 남들과는 다르게.zip](https://github.com/user-attachments/files/16061653/default.zip)
+📂 [Stage 5 [스피드런] 누구보다 빠르게 남들과는 다르게.zip](https://github.com/user-attachments/files/16065584/4._.zip)
 
 <br/>
 <br/>
