@@ -116,11 +116,11 @@ href="file:///C:/Users/muaco/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 
 ### **⬇️ 강의 첨부파일 다운로드**
 
-📖 [카카오뱅크_교육교재.zip](https://github.com/user-attachments/files/15883055/_.zip)
+[오뚜기_심화과정_강의첨부자료.zip](https://github.com/user-attachments/files/16123119/_._.zip)
 
 <br/>
 
-📂 [강의첨부파일.zip](https://github.com/user-attachments/files/15879758/default.zip)
+
 
 
 ### **✉️ 문의**
