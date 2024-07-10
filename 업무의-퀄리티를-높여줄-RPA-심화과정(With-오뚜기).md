@@ -118,7 +118,12 @@ href="file:///C:/Users/muaco/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 
 ### **⬇️ 강의 첨부파일 다운로드**
 
-[오뚜기_심화과정_강의첨부자료.zip](https://github.com/user-attachments/files/16123119/_._.zip)
+ 📌 [오뚜기_심화과정_강의첨부자료.zip](https://github.com/user-attachments/files/16123119/_._.zip)
+
+<br/>
+
+ 📌 [오뚜기_심화교육PPT_v1.0.zip](https://github.com/user-attachments/files/16156203/_.PPT_v1.0.zip)
+
 
 <br/>
 
