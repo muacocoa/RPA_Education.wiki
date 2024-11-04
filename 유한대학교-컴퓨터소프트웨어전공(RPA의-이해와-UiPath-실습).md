@@ -52,7 +52,7 @@ https://github.com/muacocoa/RPA_Education/assets/170056802/3fd874fc-6807-44d4-bb
 
 <br/>
 
-👾 **[코코아로봇제작소](https://www.youtube.com/@cocoasoft24)에서 Studio X를 먼저 만나볼 수 있어요!**
+👾 **[코코아로봇제작소](https://www.youtube.com/@cocoasoft24)에서 Studio를 먼저 만나볼 수 있어요!**
 
 [![코코아로봇제작소](https://img.youtube.com/vi/Rws-a9Vqabs/0.jpg)](https://www.youtube.com/watch?v=Rws-a9Vqabs)
 
