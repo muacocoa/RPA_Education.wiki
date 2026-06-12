@@ -92,13 +92,18 @@
 ## ❓ 자주 묻는 질문 (FAQ)
 
 **Q. Mac에서도 되나요?**
-UiPath Studio Desktop은 **Windows 전용**입니다. Mac을 쓰신다면 Windows PC를 준비하시거나, 미리 담당자에게 문의해 주세요.
+
+A. UiPath Studio Desktop은 **Windows 전용**입니다. 
+
+Mac을 쓰신다면 Windows PC를 준비하시거나, 미리 담당자에게 문의해 주세요.
 
 **Q. 회사 보안 때문에 다운로드/로그인이 안 돼요.**
-사내 **퍼블릭망**을 사용하시거나, IT 담당자에게 `cloud.uipath.com`, `download.uipath.com` 접속 허용을 요청해 주세요.
+
+A. 사내 **퍼블릭망**을 사용하시거나, IT 담당자에게 `cloud.uipath.com`, `download.uipath.com` 접속 허용을 요청해 주세요.
 
 **Q. 설치하다 막혔어요.**
-괜찮아요! 막힌 화면을 **캡처**해 두셨다가 1일차 오전 시간에 보조강사에게 보여주시면 함께 해결해 드립니다.
+
+A. 괜찮아요! 막힌 화면을 **캡처**해 두셨다가 1일차 오전 시간에 보조강사에게 보여주시면 함께 해결해 드립니다.
 
 
 <br/>
