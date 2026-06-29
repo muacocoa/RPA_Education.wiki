@@ -116,6 +116,9 @@ https://github.com/user-attachments/assets/c5ff9e56-c8a0-44c6-a35a-6c245ee3929d
 ##Excel 실습 파일
 [Excel_Exam.zip](https://github.com/user-attachments/files/29227517/Excel_Exam.zip)
 
+https://dotnet.microsoft.com/en-us/download/dotnet/8.0
+
+
 ---
 
 ## ✉️ 문의
